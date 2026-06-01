@@ -1,0 +1,23 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "m365-Lookup-SPFx",
+    "environment": "spo",
+    "packageManager": "npm",
+    "skipFeatureDeployment": true,
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "UrlLookup",
+    "componentDescription": "Lookup Microsoft 365 URL metadata",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.21.1",
+    "sdksVersions": {},
+    "version": "1.23.0",
+    "libraryName": "m-365-lookup-sp-fx",
+    "libraryId": "20ebb5dd-af18-4fe2-9cc4-b798abe37d8b",
+    "solutionShortDescription": "m365-Lookup-SPFx description",
+    "isDomainIsolated": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "url-lookup-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/urlLookup/UrlLookupWebPart.js",
+          "manifest": "./src/webparts/urlLookup/UrlLookupWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "UrlLookupWebPartStrings": "lib/webparts/urlLookup/loc/{locale}.js"
+  }
+}

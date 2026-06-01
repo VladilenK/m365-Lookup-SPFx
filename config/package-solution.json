@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "m-365-lookup-sp-fx-client-side-solution",
+    "id": "20ebb5dd-af18-4fe2-9cc4-b798abe37d8b",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "m365-Lookup-SPFx description"
+      },
+      "longDescription": {
+        "default": "m365-Lookup-SPFx description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "m-365-lookup-sp-fx Feature",
+        "description": "The feature that activates elements of the m-365-lookup-sp-fx solution.",
+        "id": "4001c12c-d344-4d40-bde4-f7e567d19b6d",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/m-365-lookup-sp-fx.sppkg"
+  }
+}
